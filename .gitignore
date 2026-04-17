@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# Local Claude Code settings (machine-specific, may contain personal config)
+.claude/settings.local.json
+
+# Your team's private configuration — copy team-config.example.md and fill it in
+team-config.md
